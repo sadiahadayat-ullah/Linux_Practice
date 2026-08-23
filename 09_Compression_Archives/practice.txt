@@ -1,0 +1,8 @@
+Linux Compression and Archives
+
+zip backup.zip notes.txt
+unzip backup.zip
+tar -cf archive.tar notes.txt
+tar -xf archive.tar
+tar -czf backup.tar.gz folder/
+tar -xzf backup.tar.gz

@@ -1,0 +1,4 @@
+Linux Searching
+
+find . -name "notes.txt"
+grep "Linux" notes.txt

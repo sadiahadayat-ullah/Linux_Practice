@@ -1,0 +1,6 @@
+Linux Permissions
+
+chmod 755 script.sh
+chmod +x script.sh
+chmod -x script.sh
+ls -l

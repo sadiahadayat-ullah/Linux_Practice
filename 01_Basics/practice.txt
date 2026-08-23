@@ -1,0 +1,9 @@
+Linux Basics Practice
+
+pwd
+ls
+mkdir test
+cd Documents
+cd ..
+cd ~
+touch notes.txt

@@ -1,0 +1,6 @@
+Linux Pipes and Redirection
+
+echo "Hello Linux" > notes.txt
+echo "Hello Linux" >> notes.txt
+ls | less
+ls | wc -l

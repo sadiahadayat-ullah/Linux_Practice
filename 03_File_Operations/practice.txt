@@ -1,0 +1,9 @@
+Linux File Operations
+
+cat notes.txt
+echo "Hello Linux"
+echo "Hello Linux" > notes.txt
+wc notes.txt
+wc -l notes.txt
+wc -w notes.txt
+wc -m notes.txt

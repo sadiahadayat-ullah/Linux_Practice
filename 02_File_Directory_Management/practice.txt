@@ -1,0 +1,12 @@
+Linux File and Directory Management Practice
+
+cp file.txt backup.txt
+mv file.txt Documents/
+mv old_name new_name
+rm notes.txt
+rmdir test
+rm -r projects
+rm -i notes.txt
+rm -ri projects
+cp -r projects backup
+file notes.txt

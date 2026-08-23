@@ -1,0 +1,4 @@
+Linux Wildcards
+
+ls*.txt
+ls file?.txt

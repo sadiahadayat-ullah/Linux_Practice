@@ -1,0 +1,7 @@
+Linux Viewing Files
+
+head notes.txt
+head -5 notes.txt
+tail notes.txt
+tail -5 notes.txt
+less notes.txt
